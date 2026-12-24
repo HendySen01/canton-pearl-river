@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Canton Pearl River Theme Icon">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#0B5CAD" />
+      <stop offset="55%" stop-color="#1D8FE1" />
+      <stop offset="100%" stop-color="#091B36" />
+    </linearGradient>
+    <linearGradient id="tower" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6F6FF" />
+      <stop offset="55%" stop-color="#8FD8FF" />
+      <stop offset="100%" stop-color="#3BB3F6" />
+    </linearGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.3" />
+      <stop offset="50%" stop-color="#BAE6FD" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.3" />
+    </linearGradient>
+  </defs>
+  <!-- 10% transparent padding around rounded square badge for Light & Dark legibility -->
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#sky)" stroke="#7DD3FC" stroke-opacity="0.55" stroke-width="2" />
+  <!-- Subtle dawn/moonlight aura -->
+  <circle cx="88" cy="38" r="10" fill="#E0F2FE" fill-opacity="0.22" />
+  <circle cx="88" cy="38" r="5" fill="#F0F9FF" fill-opacity="0.85" />
+  <!-- Stylized Canton Tower (Slim Waist) silhouette + spire -->
+  <line x1="64" y1="22" x2="64" y2="37" stroke="#F0F9FF" stroke-width="2.4" stroke-linecap="round" />
+  <circle cx="64" cy="22" r="2.2" fill="#FFFFFF" />
+  <path d="M55 38 C59 54 60 63 59 71 C57 81 53 90 50 96 L78 96 C75 90 71 81 69 71 C68 63 69 54 73 38 Z" fill="url(#tower)" fill-opacity="0.92" />
+  <!-- Cross-lattice hint -->
+  <path d="M56.5 44 L70.5 56 M71.5 44 L57.5 56 M59.5 60 L69 73 M68.5 60 L59 73 M56.5 78 L73.5 92 M71.5 78 L54.5 92" stroke="#0B3563" stroke-opacity="0.48" stroke-width="1.35" stroke-linecap="round" />
+  <!-- Haixin Bridge arc & Pearl River shimmer -->
+  <path d="M24 92 Q42 83 56 93 T104 91" fill="none" stroke="url(#river)" stroke-width="2.6" stroke-linecap="round" />
+  <path d="M30 101 Q64 96 98 101" fill="none" stroke="#7DD3FC" stroke-opacity="0.6" stroke-width="2" stroke-linecap="round" />
+</svg>

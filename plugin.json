@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "canton-pearl-river",
+  "displayName": "Canton Pearl River",
+  "description": "Photorealistic Guangzhou Canton Tower & Pearl River themes across 4 times of day (Dawn, Daylight, Blue Hour Dusk, Midnight) with paired Light/Dark palettes and WCAG AA syntax highlighting.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Apply Canton Pearl Light & Dark themes with Guangzhou Pearl River wallpapers",
+    "Switch to Canton Pearl Twilight for Morning Dawn and Blue Hour Dusk",
+    "How do I install the matching Canton Pearl themes for Antigravity CLI?"
+  ],
+  "homepage": "https://github.com/HendySen01/canton-pearl-river",
+  "repository": "https://github.com/HendySen01/canton-pearl-river",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "guangzhou",
+    "canton-tower",
+    "pearl-river",
+    "light",
+    "dark",
+    "wallpaper"
+  ]
+}

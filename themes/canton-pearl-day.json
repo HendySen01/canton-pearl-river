@@ -1,0 +1,57 @@
+{
+  "id": "canton-pearl-day",
+  "label": "Canton Pearl",
+  "mode": "light",
+  "seeds": {
+    "background": "#EEF5FB",
+    "foreground": "#0F2438",
+    "primary": "#0B5CAD",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#094E8A",
+    "sidebar": "#E2EEF8",
+    "card": "#F7FBFF",
+    "homeGlow": "#0EA5E928",
+    "border": "#0F24381E",
+    "cardBorder": "#0F243818",
+    "link": "#0A58A3",
+    "success": "#0E6B47",
+    "warning": "#925000",
+    "error": "#B8292F",
+    "sidebarStrong": "#D4E5F4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#0F243836",
+    "cardBorderStrong": "#0F24382C"
+  },
+  "syntax": {
+    "comment": "#4E6880",
+    "punctuation": "#3B566E",
+    "property": "#8A4B08",
+    "deleted": "#B8292F",
+    "inserted": "#0E6B47",
+    "tag": "#0B5CAD",
+    "constant": "#66399C",
+    "number": "#925000",
+    "string": "#0E6B47",
+    "attrName": "#8A4B08",
+    "builtin": "#0A58A3",
+    "operator": "#3B566E",
+    "variable": "#0F2438",
+    "attrValue": "#0E6B47",
+    "keyword": "#8F2558",
+    "function": "#0A58A3",
+    "className": "#0C6378",
+    "regex": "#8A4B08"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/canton-pearl-day-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/canton-pearl-day-chat.webp",
+      "rendering": "auto",
+      "opacity": 0.72
+    }
+  }
+}
